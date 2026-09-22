@@ -675,6 +675,17 @@
       "prompt": "生成一张三花猫滑着滑板从右到左前进的svg动图",
       "samples": [
         {
+          "id": "calico-skateboard-left-mimo-v2.6-flash",
+          "model": "MiMo-V2.6-Flash",
+          "provider": "Xiaomi",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/calico-skateboard-left/imported/mimo-v2.6-flash.svg",
+          "presentation": {
+            "fit": "contain"
+          }
+        },
+        {
           "id": "calico-skateboard-left-deepseek-v4.1-flash",
           "model": "DeepSeek-V4.1-Flash",
           "provider": "DeepSeek",
@@ -930,6 +941,7 @@
     }
   ],
   "modelOrder": [
+    "MiMo-V2.6-Flash",
     "DeepSeek-V4.1-Flash",
     "GPT-6 Astra",
     "Gemini 3.8 Flash",
@@ -960,6 +972,12 @@
     "未标注模型"
   ],
   "modelReleases": [
+    {
+      "model": "MiMo-V2.6-Flash",
+      "provider": "Xiaomi",
+      "releaseDate": "2026-09-22",
+      "source": "https://mimo.xiaomi.com/mimo-v2-6/article.html"
+    },
     {
       "model": "DeepSeek-V4.1-Flash",
       "provider": "DeepSeek",

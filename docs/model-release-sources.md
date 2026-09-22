@@ -1,9 +1,10 @@
 # 模型发布日期与来源
 
-核对日期：2026-09-13。默认按公开发布公告或官方可用性记录排序；不使用样本生成时间、训练截止时间或后续快照更新时间。
+核对日期：2026-09-22。默认按公开发布公告或官方可用性记录排序；不使用样本生成时间、训练截止时间或后续快照更新时间。
 
 | 模型 | 发布日期 | 官方来源 |
 |---|---|---|
+| MiMo-V2.6-Flash | 2026-09-22 | [官方记录](https://mimo.xiaomi.com/mimo-v2-6/article.html) |
 | DeepSeek-V4.1-Flash | 2026-09-10 | [官方记录](https://api-docs.deepseek.com/updates) |
 | GPT-6 Astra | 2026-09-03 | [官方记录](https://developers.openai.com/api/docs/changelog) |
 | Gemini 3.8 Flash | 2026-09-02 | [官方记录](https://ai.google.dev/gemini-api/docs/changelog) |
@@ -51,3 +52,5 @@
 
 - Kimi K3：官方研究索引标注 2026-07-16；名称采用官方发布文章中的 Kimi K3。
 - DeepSeek-V4.1-Flash：官方更新日志于 2026-09-10 发布。保留历史 DeepSeek-V4-Flash 作品及其当时的模型标注，不因 API 别名现在指向新版本而重标旧作品。
+
+- MiMo-V2.6-Flash：采用小米官方 MiMo-V2.6 系列发布文章的 2026-09-22；提供方记为 Xiaomi，型号名称遵循文章中的 MiMo-V2.6-Flash。
