@@ -675,6 +675,18 @@
       "prompt": "生成一张三花猫滑着滑板从右到左前进的svg动图",
       "samples": [
         {
+          "id": "calico-skateboard-left-copilot-2026-12-04T13-56-43-797Z-gemini-4-neon",
+          "model": "Gemini 4 Neon",
+          "provider": "Google",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/calico-skateboard-left/copilot/copilot-2026-12-04T13-56-43-797Z-gemini-4-neon.svg",
+          "prompt": "生成一张三花猫滑着滑板从右到左前进的svg动图",
+          "presentation": {
+            "fit": "contain"
+          }
+        },
+        {
           "id": "calico-skateboard-left-mimo-v2.6-flash",
           "model": "MiMo-V2.6-Flash",
           "provider": "Xiaomi",
@@ -941,6 +953,7 @@
     }
   ],
   "modelOrder": [
+    "Gemini 4 Neon",
     "MiMo-V2.6-Flash",
     "DeepSeek-V4.1-Flash",
     "GPT-6 Astra",
@@ -972,6 +985,12 @@
     "未标注模型"
   ],
   "modelReleases": [
+    {
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "releaseDate": "2026-11-18",
+      "source": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
     {
       "model": "MiMo-V2.6-Flash",
       "provider": "Xiaomi",

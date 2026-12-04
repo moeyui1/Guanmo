@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <defs>
+    <!-- 天空渐变 -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD3F4"/>
+      <stop offset="65%" stop-color="#D4F0FC"/>
+      <stop offset="100%" stop-color="#FFF4E0"/>
+    </linearGradient>
+
+    <!-- 路面渐变 -->
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7280"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+
+    <!-- 滑板木纹渐变 -->
+    <linearGradient id="deckGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="50%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#4ECDC4"/>
+    </linearGradient>
+
+    <!-- 猫咪身体裁剪（用于贴合三花斑块） -->
+    <clipPath id="bodyClip">
+      <path d="M 62,102 C 60,78 86,68 118,72 C 148,76 164,96 156,120 C 150,136 128,142 96,140 C 70,138 63,122 62,102 Z"/>
+    </clipPath>
+
+    <!-- 猫咪头部裁剪（用于贴合面部三花斑块） -->
+    <clipPath id="headClip">
+      <ellipse cx="64" cy="74" rx="34" ry="29"/>
+    </clipPath>
+  </defs>
+
+  <!-- 背景天空 -->
+  <rect width="800" height="320" fill="url(#skyGrad)"/>
+
+  <!-- 太阳 -->
+  <circle cx="110" cy="64" r="28" fill="#FFE680" opacity="0.9">
+    <animate attributeName="r" values="28;30;28" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="110" cy="64" r="38" fill="#FFE680" opacity="0.25"/>
+
+  <!-- 飘动的云朵 -->
+  <g fill="#FFFFFF" opacity="0.88">
+    <g>
+      <path d="M 180,68 Q 180,50 198,50 Q 208,36 228,42 Q 246,38 254,54 Q 270,56 268,70 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="-280,0" to="840,0" dur="28s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M 500,88 Q 500,74 514,74 Q 524,62 540,68 Q 554,66 560,78 Q 572,80 570,90 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="-580,0" to="420,0" dur="36s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M 650,52 Q 650,38 666,38 Q 678,26 696,34 Q 710,32 716,44 Q 728,46 726,56 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="-740,0" to="220,0" dur="32s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- 远山与草地 -->
+  <path d="M 0,225 Q 130,170 280,215 T 580,205 T 800,220 L 800,250 L 0,250 Z" fill="#A7D7A9"/>
+  <path d="M 0,235 Q 200,195 400,230 T 800,228 L 800,255 L 0,255 Z" fill="#88C98D"/>
+
+  <!-- 路边小树（景深装饰） -->
+  <g fill="#6CB374">
+    <circle cx="150" cy="212" r="20"/>
+    <circle cx="168" cy="218" r="15"/>
+    <rect x="147" y="224" width="6" height="16" fill="#8D6E63"/>
+
+    <circle cx="430" cy="210" r="22"/>
+    <circle cx="412" cy="218" r="14"/>
+    <rect x="427" y="224" width="6" height="16" fill="#8D6E63"/>
+
+    <circle cx="690" cy="214" r="19"/>
+    <circle cx="708" cy="220" r="13"/>
+    <rect x="687" y="225" width="6" height="15" fill="#8D6E63"/>
+  </g>
+
+  <!-- 人行道边缘与柏油路 -->
+  <rect x="0" y="238" width="800" height="12" fill="#D1D5DB"/>
+  <rect x="0" y="250" width="800" height="70" fill="url(#roadGrad)"/>
+
+  <!-- 路面虚线 -->
+  <g stroke="#FDE68A" stroke-width="4" stroke-dasharray="36 28" stroke-linecap="round" opacity="0.85">
+    <line x1="0" y1="286" x2="800" y2="286"/>
+  </g>
+
+  <!-- 主体：三花猫 + 滑板，从右到左前进 -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="860,88"
+      to="-240,88"
+      dur="5.2s"
+      repeatCount="indefinite"/>
+
+    <!-- 地面阴影 -->
+    <ellipse cx="102" cy="182" rx="68" ry="8" fill="#1F2937" opacity="0.32">
+      <animate attributeName="rx" values="68;62;68;65;68" dur="0.75s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- 滑行速度线（在右侧飘出） -->
+    <g stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.75">
+      <line x1="184" y1="92" x2="218" y2="92">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="0.45s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="210;230;210" dur="0.45s" repeatCount="indefinite"/>
+      </line>
+      <line x1="194" y1="124" x2="238" y2="124">
+        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="0.55s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="226;248;226" dur="0.55s" repeatCount="indefinite"/>
+      </line>
+      <line x1="176" y1="158" x2="212" y2="158">
+        <animate attributeName="opacity" values="0.3;0.8;0.3" dur="0.4s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- 整体弹性颠簸组 -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0,0; 0,-4; 0,0; 0,-2; 0,0"
+        dur="0.75s"
+        repeatCount="indefinite"/>
+
+      <!-- ==================== 滑板 ==================== -->
+      <g id="skateboard">
+        <!-- 滑板桥（支架） -->
+        <rect x="47" y="154" width="12" height="10" rx="2" fill="#9CA3AF" stroke="#4B5563" stroke-width="1.5"/>
+        <rect x="141" y="154" width="12" height="10" rx="2" fill="#9CA3AF" stroke="#4B5563" stroke-width="1.5"/>
+
+        <!-- 左轮（逆时针旋转，向右转左行） -->
+        <g>
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            from="0 53 168"
+            to="-360 53 168"
+            dur="0.45s"
+            repeatCount="indefinite"/>
+          <circle cx="53" cy="168" r="12" fill="#FF6B6B" stroke="#2F2C2A" stroke-width="2.5"/>
+          <circle cx="53" cy="168" r="5" fill="#FFFDF9"/>
+          <line x1="53" y1="158" x2="53" y2="178" stroke="#2F2C2A" stroke-width="1.6"/>
+          <line x1="43" y1="168" x2="63" y2="168" stroke="#2F2C2A" stroke-width="1.6"/>
+        </g>
+
+        <!-- 右轮（逆时针旋转） -->
+        <g>
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            from="0 147 168"
+            to="-360 147 168"
+            dur="0.45s"
+            repeatCount="indefinite"/>
+          <circle cx="147" cy="168" r="12" fill="#4ECDC4" stroke="#2F2C2A" stroke-width="2.5"/>
+          <circle cx="147" cy="168" r="5" fill="#FFFDF9"/>
+          <line x1="147" y1="158" x2="147" y2="178" stroke="#2F2C2A" stroke-width="1.6"/>
+          <line x1="137" y1="168" x2="157" y2="168" stroke="#2F2C2A" stroke-width="1.6"/>
+        </g>
+
+        <!-- 滑板板面（两头上翘） -->
+        <path
+          d="M 18,142 Q 34,155 56,155 L 144,155 Q 166,155 182,142 Q 186,139 183,136 Q 166,148 144,148 L 56,148 Q 34,148 17,136 Q 14,139 18,142 Z"
+          fill="url(#deckGrad)"
+          stroke="#2F2C2A"
+          stroke-width="2.5"
+          stroke-linejoin="round"/>
+      </g>
+
+      <!-- ==================== 三花猫（面向左侧） ==================== -->
+      <g id="calico-cat">
+        <!-- 飘动的尾巴（右侧，橙黑相间） -->
+        <g>
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="-6 150 108; 10 150 108; -6 150 108"
+            dur="0.9s"
+            repeatCount="indefinite"/>
+          <path
+            d="M 150,108 C 174,102 186,80 176,62 C 171,53 160,57 163,66 C 169,80 161,94 148,98 Z"
+            fill="#FFFDF9"
+            stroke="#2F2C2A"
+            stroke-width="2.8"
+            stroke-linejoin="round"/>
+          <!-- 尾巴橘色段与黑色尾尖 -->
+          <path d="M 156,102 C 170,96 177,85 177,74 L 166,76 C 166,85 160,92 152,96 Z" fill="#F08A3C"/>
+          <path d="M 176,62 C 171,53 160,57 163,66 C 166,72 167,74 167,76 L 177,74 C 179,69 178,65 176,62 Z" fill="#322E2C"/>
+          <!-- 重绘尾巴描边 -->
+          <path
+            d="M 150,108 C 174,102 186,80 176,62 C 171,53 160,57 163,66 C 169,80 161,94 148,98 Z"
+            fill="none"
+            stroke="#2F2C2A"
+            stroke-width="2.8"
+            stroke-linejoin="round"/>
+        </g>
+
+        <!-- 远侧前腿与后腿 -->
+        <path d="M 74,126 L 68,148 Q 66,152 60,151 Q 56,150 58,145 L 65,124 Z" fill="#EDE7DF" stroke="#2F2C2A" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M 134,126 L 138,148 Q 139,152 132,152 Q 127,151 128,146 L 124,126 Z" fill="#EDE7DF" stroke="#2F2C2A" stroke-width="2.6" stroke-linejoin="round"/>
+
+        <!-- 身体主体（白底） -->
+        <path
+          d="M 62,102 C 60,78 86,68 118,72 C 148,76 164,96 156,120 C 150,136 128,142 96,140 C 70,138 63,122 62,102 Z"
+          fill="#FFFDF9"/>
+
+        <!-- 身体三花斑块（裁剪在身体轮廓内） -->
+        <g clip-path="url(#bodyClip)">
+          <!-- 背部大块橘斑 -->
+          <ellipse cx="104" cy="80" rx="28" ry="20" fill="#F08A3C"/>
+          <!-- 臀部大块黑斑 -->
+          <ellipse cx="144" cy="96" rx="24" ry="22" fill="#322E2C"/>
+          <!-- 侧腹小橘斑 -->
+          <circle cx="128" cy="116" r="13" fill="#F08A3C"/>
+        </g>
+
+        <!-- 身体描边 -->
+        <path
+          d="M 62,102 C 60,78 86,68 118,72 C 148,76 164,96 156,120 C 150,136 128,142 96,140 C 70,138 63,122 62,102 Z"
+          fill="none"
+          stroke="#2F2C2A"
+          stroke-width="2.8"/>
+
+        <!-- 近侧前腿（稳稳踩在滑板前部） -->
+        <path d="M 84,124 L 78,148 Q 76,153 69,152 Q 64,151 67,145 L 73,122 Z" fill="#FFFDF9" stroke="#2F2C2A" stroke-width="2.8" stroke-linejoin="round"/>
+        <!-- 近侧后腿（屈膝踩在滑板后部） -->
+        <path d="M 142,120 C 148,132 146,144 142,150 Q 138,154 132,151 Q 129,149 132,144 L 132,126 Z" fill="#FFFDF9" stroke="#2F2C2A" stroke-width="2.8" stroke-linejoin="round"/>
+
+        <!-- 飘动的红色小围巾 -->
+        <g>
+          <path d="M 78,94 Q 108,88 128,80 Q 132,87 122,93 Q 104,101 80,101 Z" fill="#EF476F" stroke="#2F2C2A" stroke-width="2.2" stroke-linejoin="round">
+            <animate attributeName="d"
+              values="M 78,94 Q 108,88 128,80 Q 132,87 122,93 Q 104,101 80,101 Z;
+                      M 78,94 Q 108,95 130,90 Q 132,97 121,100 Q 103,104 80,101 Z;
+                      M 78,94 Q 108,88 128,80 Q 132,87 122,93 Q 104,101 80,101 Z"
+              dur="0.6s"
+              repeatCount="indefinite"/>
+          </path>
+          <path d="M 52,92 Q 68,104 86,96" fill="none" stroke="#EF476F" stroke-width="7" stroke-linecap="round"/>
+          <path d="M 52,92 Q 68,104 86,96" fill="none" stroke="#2F2C2A" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- 头部整体（带轻微点头韵律） -->
+        <g>
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="-2 68 86; 3 68 86; -2 68 86"
+            dur="0.75s"
+            repeatCount="indefinite"/>
+
+          <!-- 左耳（橘色，朝前偏左） -->
+          <polygon points="39,58 34,32 58,48" fill="#F08A3C" stroke="#2F2C2A" stroke-width="2.8" stroke-linejoin="round"/>
+          <polygon points="41,53 39,40 52,48" fill="#F9B4C4"/>
+
+          <!-- 右耳（黑灰色，偏右） -->
+          <polygon points="72,48 92,32 91,59" fill="#322E2C" stroke="#2F2C2A" stroke-width="2.8" stroke-linejoin="round"/>
+          <polygon points="77,49 88,40 87,55" fill="#F9B4C4"/>
+
+          <!-- 头部白底 -->
+          <ellipse cx="64" cy="74" rx="34" ry="29" fill="#FFFDF9"/>
+
+          <!-- 面部三花斑块 -->
+          <g clip-path="url(#headClip)">
+            <!-- 额头左橘斑 -->
+            <circle cx="44" cy="54" r="22" fill="#F08A3C"/>
+            <!-- 右侧黑斑 -->
+            <circle cx="88" cy="60" r="22" fill="#322E2C"/>
+          </g>
+
+          <!-- 头部描边 -->
+          <ellipse cx="64" cy="74" rx="34" ry="29" fill="none" stroke="#2F2C2A" stroke-width="2.8"/>
+
+          <!-- 眼睛（面向左侧看前方，带眨眼动画） -->
+          <g fill="#2F2C2A">
+            <ellipse cx="47" cy="74" rx="3.8" ry="4.5">
+              <animate attributeName="ry" values="4.5;4.5;0.5;4.5;4.5" keyTimes="0;0.88;0.92;0.96;1" dur="3.2s" repeatCount="indefinite"/>
+            </ellipse>
+            <ellipse cx="69" cy="74" rx="3.8" ry="4.5">
+              <animate attributeName="ry" values="4.5;4.5;0.5;4.5;4.5" keyTimes="0;0.88;0.92;0.96;1" dur="3.2s" repeatCount="indefinite"/>
+            </ellipse>
+            <!-- 眼神高光 -->
+            <circle cx="45.8" cy="72.4" r="1.4" fill="#FFFFFF"/>
+            <circle cx="67.8" cy="72.4" r="1.4" fill="#FFFFFF"/>
+          </g>
+
+          <!-- 腮红 -->
+          <ellipse cx="40" cy="82" rx="4.5" ry="2.6" fill="#FF9EBB" opacity="0.65"/>
+          <ellipse cx="75" cy="82" rx="4.5" ry="2.6" fill="#FF9EBB" opacity="0.65"/>
+
+          <!-- 粉色小鼻子与猫咪微笑 -->
+          <polygon points="54,79 60,79 57,83" fill="#F2849E"/>
+          <path d="M 51,85 Q 54,89 57,85 Q 60,89 63,85" fill="none" stroke="#2F2C2A" stroke-width="2" stroke-linecap="round"/>
+
+          <!-- 两侧胡须 -->
+          <g stroke="#2F2C2A" stroke-width="1.8" stroke-linecap="round">
+            <line x1="36" y1="78" x2="22" y2="75"/>
+            <line x1="36" y1="83" x2="21" y2="85"/>
+            <line x1="78" y1="78" x2="93" y2="75"/>
+            <line x1="78" y1="83" x2="93" y2="85"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
