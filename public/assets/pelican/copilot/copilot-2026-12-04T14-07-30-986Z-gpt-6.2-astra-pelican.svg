@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Pelican on the coast road</title>
+  <desc id="desc">A white pelican pedals a coral-red bicycle along a seaside promenade, its long golden bill pointing into the breeze.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#8ecbc9"/>
+      <stop offset=".7" stop-color="#f8e6bb"/>
+      <stop offset="1" stop-color="#ffd4a2"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#82c7bc"/>
+      <stop offset="1" stop-color="#41989b"/>
+    </linearGradient>
+    <linearGradient id="pouch" x2=".2" y2="1">
+      <stop stop-color="#ffcf69"/>
+      <stop offset="1" stop-color="#ef9651"/>
+    </linearGradient>
+    <g id="spokes" fill="none" stroke="#718c86" stroke-width="2">
+      <path d="M0-68V68M-68 0H68M-48.1-48.1 48.1 48.1M-48.1 48.1 48.1-48.1M-26-62.8 26 62.8M-62.8-26 62.8 26M-62.8 26 62.8-26M-26 62.8 26-62.8"/>
+      <path d="M29-58 34-56" stroke="#ffca65" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="wheel">
+      <circle r="73" fill="none" stroke="#203f43" stroke-width="10"/>
+      <circle r="68.5" fill="none" stroke="#ffe8b7" stroke-width="4"/>
+      <g>
+        <use href="#spokes"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1s" repeatCount="indefinite"/>
+      </g>
+      <circle r="8" fill="#758f87" stroke="#284b4b" stroke-width="3"/>
+      <circle r="3" fill="#ffebba"/>
+    </g>
+    <g id="foot">
+      <path d="M-9-8Q-4-10 1-6L16-3Q21-1 18 2L8 1 4 3-3 1-9 2Q-13 0-9-8Z" fill="#e99c4e" stroke="#654c3d" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="m-2-5 10 4" fill="none" stroke="#fdd184" stroke-width="2" stroke-linecap="round"/>
+      <rect x="-14" y="3" width="32" height="6" rx="3" fill="#28474a"/>
+      <path d="M-8 6H9" stroke="#ffcb67" stroke-width="2"/>
+    </g>
+    <pattern id="pavers" width="120" height="56" patternUnits="userSpaceOnUse">
+      <path d="M12 14h35m46 24h13" fill="none" stroke="#bd8f74" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="744" cy="107" r="52" fill="#ffedb9"/>
+  <g fill="#fff3d4" opacity=".8">
+    <path d="M45 115q10-14 32-12 5-23 32-23 21 0 30 17 20-6 34 8 15-1 23 10Z"/>
+    <path d="M239 66q10-11 24-9 6-14 20-14 17 0 24 13 16-2 26 10Z"/>
+    <path d="M790 158q12-12 29-11 8-20 29-19 18 1 24 14 19-4 38 16Z"/>
+  </g>
+  <g fill="none" stroke="#638c88" stroke-width="2.6" stroke-linecap="round">
+    <path d="M173 162q8-2 13 5 4-9 12-10m23-18q6-1 10 4 2-6 9-8M677 72q6-1 11 4 4-7 11-7"/>
+  </g>
+  <path d="M0 265q69-20 136-11t138 4q66-11 128 8t147 0q83-19 155-8t133-4q63-11 123-1v63H0Z" fill="#b3c9b3"/>
+  <rect y="273" width="960" height="139" fill="url(#sea)"/>
+  <path d="M0 273h960" stroke="#f2e7c7" stroke-width="3"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M673 283h113m-99 9h70m-46 9h65m-91 11h49m-29 12h49m-38 12h18" stroke="#f9deaa" stroke-width="4"/>
+    <path d="M25 295h43m19 0h8m52 28h73m-164 23h86m605 12h60m35-49h45m-584-18h40m486 83h73" stroke="#bdE0ce" stroke-width="3"/>
+  </g>
+  <path d="M769 278q33-13 62-15l29-15 33 3 28-14 39-2v44Z" fill="#63978c"/>
+  <g stroke="#547c76" stroke-linejoin="round" stroke-width="2">
+    <path d="m867 252 5-41h10l6 41Z" fill="#fbe8c6"/>
+    <path d="m870 231 1-9h13l1 9Z" fill="#df8366" stroke="none"/>
+    <path d="M871 211v-11h12v11Z" fill="#ffe1a0"/>
+    <path d="m867 201 10-9 10 9Zm1 10h18v3h-18Z" fill="#517673"/>
+  </g>
+  <path d="M0 377q97-17 183-11l51 9-38 14H0Z" fill="#5b9691"/>
+  <path d="M0 398h960v142H0Z" fill="#eac5a0"/>
+  <path d="M0 399h960" stroke="#fff1ce" stroke-width="8"/>
+  <path d="M0 409h960" stroke="#bf967a" stroke-width="3"/>
+  <g>
+    <rect x="-120" y="426" width="1200" height="114" fill="url(#pavers)" opacity=".6"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-120 0" dur="1s" repeatCount="indefinite"/>
+  </g>
+  <ellipse cx="474" cy="453" rx="222" ry="10" fill="#aa8f78" opacity=".4"/>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(325 374)"><use href="#wheel"/></g>
+    <g transform="translate(633 374)"><use href="#wheel"/></g>
+
+    <!-- The far leg and crank pass behind the frame. -->
+    <path d="M432 251Q392 294 397 311L425 367" fill="none" stroke="#987149" stroke-width="10">
+      <animate attributeName="d" dur="2s" repeatCount="indefinite" values="
+        M432 251Q392 294 397 311L425 367;
+        M432 251Q388 288 394 302L433 349;
+        M432 251Q393 280 401 295L450 342;
+        M432 251Q403 285 412 301L468 349;
+        M432 251Q412 297 419 311L475 367;
+        M432 251Q413 310 420 324L468 385;
+        M432 251Q406 315 411 330L450 392;
+        M432 251Q395 309 402 324L433 385;
+        M432 251Q392 294 397 311L425 367"/>
+    </path>
+    <g transform="translate(457 373)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="180" to="540" dur="2s" repeatCount="indefinite"/>
+        <path d="M0 0H25" stroke="#556964" stroke-width="8"/>
+        <g transform="translate(25)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="-180" to="-540" dur="2s" repeatCount="indefinite"/>
+            <use href="#foot"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g fill="none">
+      <path d="M304 292q40-13 75 13m198 4q33-25 72-15" stroke="#315959" stroke-width="7"/>
+      <path d="M304 290q40-13 75 13m198 4q33-25 72-15" stroke="#f2bd84" stroke-width="3"/>
+      <path d="m325 374 92-85 40 84-132 1m92-85 164-12-124 96m124-96 15 33q12 40 37 64" stroke="#643f37" stroke-width="12"/>
+      <path d="m325 374 92-85 40 84-132 1m92-85 164-12-124 96m124-96 15 33q12 40 37 64" stroke="#e87351" stroke-width="7.5"/>
+      <path d="m424 286 148-11m-107 89 112-84" stroke="#ffc496" stroke-width="2"/>
+      <path d="m417 289-11-25m175 13-9-28q-2-9 8-11l17-4" stroke="#28484a" stroke-width="7"/>
+      <path d="m584 237 17-4" stroke="#744d3c" stroke-width="9"/>
+      <path d="M596 239q26 26 1 66" stroke="#486461" stroke-width="2.3"/>
+      <path d="M325 365 455 355a18 18 0 1 1 2 36l-132-8a9 9 0 0 1 0-18Z" stroke="#3a5552" stroke-width="3"/>
+    </g>
+    <circle cx="457" cy="373" r="17" fill="#f6bd84" stroke="#355253" stroke-width="4"/>
+    <circle cx="457" cy="373" r="10" fill="#c57955"/>
+    <path d="M384 261q5-7 17-4 15 4 36 2 8-1 7 4-10 8-45 8-14 0-15-10Z" fill="#694d40" stroke="#304849" stroke-width="3"/>
+
+    <!-- The ankle follows the forward pedal; the hock folds on the upstroke. -->
+    <path d="M416 248Q409 297 419 311L475 367" fill="none" stroke="#c78648" stroke-width="11">
+      <animate attributeName="d" dur="2s" repeatCount="indefinite" values="
+        M416 248Q409 297 419 311L475 367;
+        M416 248Q409 311 420 324L468 385;
+        M416 248Q401 317 411 330L450 392;
+        M416 248Q392 310 402 324L433 385;
+        M416 248Q387 296 397 311L425 367;
+        M416 248Q382 289 394 302L433 349;
+        M416 248Q387 281 401 295L450 342;
+        M416 248Q398 286 412 301L468 349;
+        M416 248Q409 297 419 311L475 367"/>
+    </path>
+    <g transform="translate(457 373)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2s" repeatCount="indefinite"/>
+        <path d="M0 0H25" stroke="#304d4d" stroke-width="8"/>
+        <circle r="3" fill="#fce4b5"/>
+        <g transform="translate(25)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="2s" repeatCount="indefinite"/>
+            <use href="#foot"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 408 259;1 408 259;0 408 259" dur="1s" repeatCount="indefinite"/>
+      <!-- Swept tail, breast, and folded neck form a single silhouette. -->
+      <path d="M451 178q19-19 29-38-11-11-7-25 4-20 26-25l-11-5q13-4 25 3l-5-8q17 2 23 13 21 4 23 24 1 13-11 22-18 17-28 41-9 23-22 48-16 30-45 36-42 9-75-16-16-12-28-30l-39-22 24 1-38-24q34 3 64 15 55 18 95-10Z" fill="#fff4d9" stroke="#304e50" stroke-width="3.5"/>
+      <path d="M308 177q39 9 76 23l-22 6q-26-7-54-29Zm15 22 38 8-10 7Z" fill="#464f50"/>
+      <path d="M354 213q36 31 79 31 36 1 57-23-15 41-54 42-49 5-82-50Z" fill="#d0d5c3"/>
+      <path d="M480 139q9 7 22 7-10 26-34 46 12-21 12-33l-16 19q13-24 16-39Z" fill="#dfddc5"/>
+      <path d="M478 114q6-22 29-23 17-1 27 9-21-3-31 13-11 11-25 1Z" fill="#f1d289"/>
+      <path d="M531 117q14-7 32-1l96 16q9 2 7 10-3 7-8 9l2-10q-37 1-65 13-46 19-62-6-9-14-2-31Z" fill="url(#pouch)" stroke="#624e3f" stroke-width="3"/>
+      <path d="M532 119q14-8 32-2l93 15q10 1 10 8l-3 6-3-8q-61-4-123-8l-9-4Z" fill="#ffd782" stroke="#675343" stroke-width="2.5"/>
+      <path d="M546 137q13 13 37 13m-29-12q12 8 28 8" fill="none" stroke="#d58c4d" stroke-width="2"/>
+      <path d="m548 119 6 1" stroke="#826949" stroke-width="2.6"/>
+      <circle cx="522" cy="113" r="9" fill="#e5b35e"/>
+      <circle cx="523" cy="113" r="5.6" fill="#273f42"/>
+      <circle cx="525" cy="111" r="1.8" fill="#fff9df"/>
+
+      <!-- A neckerchief streams backwards in the sea breeze. -->
+      <path d="M470 168q-19-9-34-4-18 7-40-2 14 16 31 16-12 6-22 4 19 13 40 1l24-7Z" fill="#ce5949" stroke="#844b40" stroke-width="2.5"/>
+      <path d="M471 161q11 11 30 12l-5 12q-19 0-32-14Z" fill="#ec7958" stroke="#804d41" stroke-width="2.5"/>
+      <path d="m472 167 20 9" stroke="#ffbd83" stroke-width="3"/>
+
+      <path d="M390 205q21-20 52-11 25 7 57 20 42 17 86 15 11 0 12 4 0 5-12 7l-24 1 10 3q-31 6-58-1-51-3-86-8-30-4-37-19" fill="#f4ead1" stroke="#375354" stroke-width="3.3"/>
+      <path d="M447 213q42 20 78 21 33 1 63-2-20 8-49 8l21 3q-66 1-113-30Z" fill="#616c68"/>
+      <path d="M411 207q20-6 38 5m-28 2q18-1 33 7m-24 0 17 5" fill="none" stroke="#c5c6b3" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

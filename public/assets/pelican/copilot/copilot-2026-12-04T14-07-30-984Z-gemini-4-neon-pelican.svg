@@ -1,0 +1,528 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="An animated pelican riding a bicycle along a sunny coastal bike path">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4AA8D8"/>
+      <stop offset="52%" stop-color="#8BD3EC"/>
+      <stop offset="86%" stop-color="#F6DFB8"/>
+      <stop offset="100%" stop-color="#FCEBC8"/>
+    </linearGradient>
+
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9D6" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#FFE680" stop-opacity="0.85"/>
+      <stop offset="72%" stop-color="#FFD166" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFD166" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="oceanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A8EB8"/>
+      <stop offset="45%" stop-color="#227CA6"/>
+      <stop offset="100%" stop-color="#196187"/>
+    </linearGradient>
+
+    <linearGradient id="promenadeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE0C6"/>
+      <stop offset="100%" stop-color="#D9C19E"/>
+    </linearGradient>
+
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#687382"/>
+      <stop offset="25%" stop-color="#586371"/>
+      <stop offset="100%" stop-color="#454E5B"/>
+    </linearGradient>
+
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E85A47"/>
+      <stop offset="100%" stop-color="#C43B2B"/>
+    </linearGradient>
+
+    <linearGradient id="pelicanBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#E2DDD2"/>
+    </linearGradient>
+
+    <linearGradient id="pelicanWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#EFECE4"/>
+      <stop offset="100%" stop-color="#D7D2C6"/>
+    </linearGradient>
+
+    <linearGradient id="beakUpper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7B33D"/>
+      <stop offset="78%" stop-color="#F19830"/>
+      <stop offset="100%" stop-color="#E36C4B"/>
+    </linearGradient>
+
+    <linearGradient id="pouchGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAD064"/>
+      <stop offset="60%" stop-color="#F2AA38"/>
+      <stop offset="100%" stop-color="#DE8524"/>
+    </linearGradient>
+
+    <linearGradient id="basketGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D89F5C"/>
+      <stop offset="100%" stop-color="#A86E34"/>
+    </linearGradient>
+
+    <linearGradient id="palmLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5BB365"/>
+      <stop offset="100%" stop-color="#2F7D47"/>
+    </linearGradient>
+
+    <g id="wheelAssembly">
+      <circle cx="0" cy="0" r="76" fill="none" stroke="#2B3038" stroke-width="11"/>
+      <circle cx="0" cy="0" r="71" fill="none" stroke="#454C57" stroke-width="2" stroke-dasharray="14 8"/>
+      <circle cx="0" cy="0" r="65" fill="none" stroke="#DCE2E8" stroke-width="5"/>
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#9AA5B1" stroke-width="1.5"/>
+      <g stroke="#CBD3DC" stroke-width="1.8" stroke-linecap="round">
+        <line x1="0" y1="-61" x2="0" y2="61"/>
+        <line x1="-61" y1="0" x2="61" y2="0"/>
+        <line x1="-43.1" y1="-43.1" x2="43.1" y2="43.1"/>
+        <line x1="-43.1" y1="43.1" x2="43.1" y2="-43.1"/>
+        <line x1="-30.5" y1="-52.8" x2="30.5" y2="52.8"/>
+        <line x1="-52.8" y1="-30.5" x2="52.8" y2="30.5"/>
+        <line x1="-52.8" y1="30.5" x2="52.8" y2="-30.5"/>
+        <line x1="-30.5" y1="52.8" x2="30.5" y2="-52.8"/>
+      </g>
+      <rect x="-2" y="-63" width="4" height="9" rx="1.5" fill="#E3B341"/>
+      <circle cx="0" cy="0" r="10" fill="#B8C2CC" stroke="#5D6773" stroke-width="2"/>
+      <circle cx="0" cy="0" r="4.5" fill="#E8EEF3"/>
+    </g>
+
+    <g id="webbedFoot">
+      <path d="M-12,-4 C-4,-6 8,-4 22,-1 C25,0 26,3 23,5 C16,7 4,7 -8,6 C-14,5 -16,0 -12,-4 Z" fill="#F09A2E" stroke="#C87216" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M-4,2 L18,1 M-3,4 L15,5" stroke="#D17B19" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+
+    <g id="cloudTile">
+      <g fill="#FFFFFF" opacity="0.9">
+        <path d="M90,108 C90,94 104,84 119,86 C126,72 146,66 162,74 C174,64 196,68 202,84 C216,86 225,96 223,108 Z"/>
+        <path d="M405,74 C405,63 416,56 428,58 C435,46 452,43 464,51 C475,47 489,53 492,64 C502,66 508,71 507,78 L405,78 Z" opacity="0.82"/>
+        <path d="M700,124 C700,111 712,102 726,104 C734,90 755,86 770,95 C783,88 803,94 808,107 C820,109 828,116 826,126 Z" opacity="0.88"/>
+      </g>
+    </g>
+
+    <g id="horizonTile">
+      <path d="M55,295 Q115,256 195,274 Q250,286 305,295 Z" fill="#6D9B9E" opacity="0.55"/>
+      <path d="M560,295 Q640,264 730,278 Q800,289 860,295 Z" fill="#5D8C92" opacity="0.48"/>
+      <g transform="translate(152,218)">
+        <polygon points="8,54 14,12 24,12 30,54" fill="#FFFFFF"/>
+        <polygon points="10.5,38 12.2,27 25.8,27 27.5,38" fill="#D94A38"/>
+        <rect x="12" y="6" width="14" height="7" rx="1" fill="#3B4958"/>
+        <rect x="14" y="8" width="10" height="4" fill="#FFE680"/>
+        <polygon points="10,6 19,-4 28,6" fill="#D94A38"/>
+      </g>
+      <g transform="translate(420,264)">
+        <path d="M0,26 L36,26 L30,33 L6,33 Z" fill="#E36552"/>
+        <line x1="18" y1="0" x2="18" y2="26" stroke="#FFFFFF" stroke-width="1.6"/>
+        <polygon points="18,2 18,24 34,24" fill="#FFFDF7"/>
+        <polygon points="16,6 16,24 4,24" fill="#F2E8D5"/>
+      </g>
+      <g transform="translate(760,270) scale(0.8)">
+        <path d="M0,26 L36,26 L30,33 L6,33 Z" fill="#355C7D"/>
+        <line x1="18" y1="0" x2="18" y2="26" stroke="#FFFFFF" stroke-width="1.6"/>
+        <polygon points="18,2 18,24 34,24" fill="#FFFDF7"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8">
+        <path d="M290,166 Q296,158 302,165 Q308,158 314,166"/>
+        <path d="M322,150 Q326,144 331,149 Q336,144 340,150"/>
+        <path d="M640,174 Q646,166 652,173 Q658,166 664,174"/>
+      </g>
+    </g>
+
+    <g id="waveTile">
+      <g stroke="#7FD0E8" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.45">
+        <path d="M25,314 Q45,309 65,314 T105,314"/>
+        <path d="M210,332 Q235,326 260,332 T310,332"/>
+        <path d="M410,318 Q432,312 454,318 T498,318"/>
+        <path d="M585,342 Q610,336 635,342 T685,342"/>
+        <path d="M770,322 Q795,316 820,322 T870,322"/>
+      </g>
+      <g stroke="#FFF6D6" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.4">
+        <line x1="120" y1="306" x2="165" y2="306"/>
+        <line x1="340" y1="326" x2="378" y2="326"/>
+        <line x1="515" y1="312" x2="555" y2="312"/>
+        <line x1="715" y1="336" x2="755" y2="336"/>
+        <line x1="880" y1="309" x2="928" y2="309"/>
+      </g>
+    </g>
+
+    <g id="promenadeTile">
+      <g>
+        <rect x="0" y="378" width="960" height="8" fill="#F4E7CF"/>
+        <rect x="0" y="386" width="960" height="22" fill="url(#promenadeGrad)"/>
+        <rect x="44" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="164" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="284" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="404" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="524" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="644" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="764" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <rect x="884" y="362" width="12" height="46" rx="2" fill="#E6D2B2"/>
+        <path d="M0,368 L960,368" stroke="#FAF0DC" stroke-width="4"/>
+      </g>
+      <g transform="translate(215,375)">
+        <path d="M0,33 Q-6,-22 8,-92 L18,-90 Q8,-22 14,33 Z" fill="#9E7652"/>
+        <g transform="translate(13,-90)" fill="url(#palmLeaf)">
+          <path d="M0,0 C-24,-14 -48,-6 -62,12 C-42,6 -22,6 0,4 Z"/>
+          <path d="M0,0 C-18,-26 -40,-34 -58,-24 C-38,-20 -20,-12 0,2 Z"/>
+          <path d="M0,0 C10,-28 34,-38 56,-28 C34,-20 18,-10 0,2 Z"/>
+          <path d="M0,0 C26,-16 52,-8 68,12 C46,6 24,5 0,4 Z"/>
+          <path d="M0,2 C22,4 42,20 48,40 C34,26 18,16 0,8 Z"/>
+          <path d="M0,2 C-20,6 -36,22 -42,40 C-28,26 -14,16 0,8 Z"/>
+        </g>
+      </g>
+      <g transform="translate(715,375) scale(0.86)">
+        <path d="M0,33 Q8,-22 -6,-92 L-16,-90 Q-4,-22 -12,33 Z" fill="#946D4B"/>
+        <g transform="translate(-11,-90)" fill="url(#palmLeaf)">
+          <path d="M0,0 C-24,-14 -48,-6 -62,12 C-42,6 -22,6 0,4 Z"/>
+          <path d="M0,0 C-18,-26 -40,-34 -58,-24 C-38,-20 -20,-12 0,2 Z"/>
+          <path d="M0,0 C10,-28 34,-38 56,-28 C34,-20 18,-10 0,2 Z"/>
+          <path d="M0,0 C26,-16 52,-8 68,12 C46,6 24,5 0,4 Z"/>
+          <path d="M0,2 C22,4 42,20 48,40 C34,26 18,16 0,8 Z"/>
+        </g>
+      </g>
+      <g fill="#4E9C62">
+        <ellipse cx="105" cy="405" rx="34" ry="15"/>
+        <ellipse cx="132" cy="408" rx="22" ry="11" fill="#63B275"/>
+        <ellipse cx="478" cy="406" rx="38" ry="14"/>
+        <ellipse cx="508" cy="409" rx="24" ry="10" fill="#63B275"/>
+        <ellipse cx="835" cy="406" rx="32" ry="13"/>
+      </g>
+    </g>
+
+    <g id="roadDashTile">
+      <rect x="20" y="468" width="68" height="6" rx="3" fill="#FAF2DF" opacity="0.88"/>
+      <rect x="180" y="468" width="68" height="6" rx="3" fill="#FAF2DF" opacity="0.88"/>
+      <rect x="340" y="468" width="68" height="6" rx="3" fill="#FAF2DF" opacity="0.88"/>
+      <ellipse cx="110" cy="442" rx="14" ry="2.2" fill="#464F5C" opacity="0.45"/>
+      <ellipse cx="290" cy="508" rx="18" ry="2.6" fill="#3B434F" opacity="0.45"/>
+      <ellipse cx="430" cy="494" rx="12" ry="2" fill="#3B434F" opacity="0.4"/>
+    </g>
+  </defs>
+
+  <!-- Sky & Sun -->
+  <rect width="960" height="310" fill="url(#skyGrad)"/>
+  <circle cx="155" cy="102" r="92" fill="url(#sunGlow)"/>
+  <circle cx="155" cy="102" r="34" fill="#FFF7C8"/>
+
+  <!-- Drifting Clouds (8s seamless loop) -->
+  <g>
+    <use href="#cloudTile" x="0" y="0"/>
+    <use href="#cloudTile" x="960" y="0"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Ocean & Horizon -->
+  <rect x="0" y="295" width="960" height="88" fill="url(#oceanGrad)"/>
+  <g>
+    <use href="#horizonTile" x="0" y="0"/>
+    <use href="#horizonTile" x="960" y="0"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <use href="#waveTile" x="0" y="0"/>
+    <use href="#waveTile" x="960" y="0"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Midground Coastal Promenade (4s seamless loop = 2 cycles in 8s) -->
+  <g>
+    <use href="#promenadeTile" x="0" y="0"/>
+    <use href="#promenadeTile" x="960" y="0"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Foreground Bike Path & Curb -->
+  <rect x="0" y="408" width="960" height="12" fill="#DFC9A6"/>
+  <rect x="0" y="418" width="960" height="4" fill="#BFA682"/>
+  <rect x="0" y="422" width="960" height="118" fill="url(#roadGrad)"/>
+
+  <!-- Scrolling Road Markings (1.6s seamless 480px loop = 5 cycles in 8s, matching wheel speed) -->
+  <g>
+    <use href="#roadDashTile" x="0" y="0"/>
+    <use href="#roadDashTile" x="480" y="0"/>
+    <use href="#roadDashTile" x="960" y="0"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-480 0" dur="1.6s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Ground Shadow under Bicycle -->
+  <ellipse cx="480" cy="476" rx="188" ry="13" fill="#2B323B" opacity="0.42">
+    <animate attributeName="rx" values="188;183;188" dur="1s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- FAR SIDE: Pelican Left Leg, Far Crank & Pedal (behind bicycle frame) -->
+  <g id="farSidePedaling">
+    <!-- Far Leg (starts at 180 deg phase) -->
+    <path fill="none" stroke="#D9831E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="2s" repeatCount="indefinite"
+        values="M420,276 L481,326 L425,394;
+                M420,276 L492,303 L435,370;
+                M420,276 L496,280 L459,360;
+                M420,276 L496,283 L483,370;
+                M420,276 L491,306 L493,394;
+                M420,276 L477,330 L483,418;
+                M420,276 L467,340 L459,428;
+                M420,276 L471,337 L435,418;
+                M420,276 L481,326 L425,394"/>
+    </path>
+    <!-- Far Crank Arm + Level Pedal + Far Webbed Foot -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 465 402" to="360 465 402" dur="2s" repeatCount="indefinite"/>
+      <line x1="465" y1="402" x2="431" y2="402" stroke="#8C96A3" stroke-width="6.5" stroke-linecap="round"/>
+      <g transform="translate(431,402)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="2s" repeatCount="indefinite"/>
+          <rect x="-12" y="-3" width="24" height="6.5" rx="2.5" fill="#2F3640"/>
+          <g transform="translate(-4,-6)" opacity="0.92">
+            <use href="#webbedFoot"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- BICYCLE WHEELS & FRAME -->
+  <g id="bicycle">
+    <!-- Rear Wheel (rotating 5x in 8s -> dur 1.6s) -->
+    <g transform="translate(345,396)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.6s" repeatCount="indefinite"/>
+        <use href="#wheelAssembly"/>
+      </g>
+    </g>
+
+    <!-- Front Wheel (rotating 5x in 8s -> dur 1.6s) -->
+    <g transform="translate(615,396)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.6s" repeatCount="indefinite"/>
+        <use href="#wheelAssembly"/>
+      </g>
+    </g>
+
+    <!-- Fenders (Mudguards) -->
+    <path d="M266,383 A81,81 0 0,1 416,356" fill="none" stroke="#F4E8D1" stroke-width="8" stroke-linecap="round"/>
+    <path d="M266,383 A81,81 0 0,1 416,356" fill="none" stroke="#D94A38" stroke-width="2" stroke-linecap="round"/>
+    <path d="M541,363 A81,81 0 0,1 694,378" fill="none" stroke="#F4E8D1" stroke-width="8" stroke-linecap="round"/>
+    <path d="M541,363 A81,81 0 0,1 694,378" fill="none" stroke="#D94A38" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Chain & Rear Cog -->
+    <circle cx="345" cy="396" r="11" fill="#6F7A87" stroke="#3F4752" stroke-width="2"/>
+    <line x1="345" y1="385" x2="465" y2="379" stroke="#3E4652" stroke-width="3" stroke-dasharray="5 3"/>
+    <line x1="345" y1="407" x2="465" y2="425" stroke="#3E4652" stroke-width="3" stroke-dasharray="5 3"/>
+
+    <!-- Main Cruiser Frame -->
+    <g fill="none" stroke="url(#frameGrad)" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Chainstay & Seatstay -->
+      <line x1="345" y1="396" x2="465" y2="402" stroke-width="7"/>
+      <line x1="345" y1="396" x2="422" y2="268" stroke-width="6.5"/>
+      <!-- Seat Tube -->
+      <line x1="465" y1="402" x2="422" y2="268" stroke-width="9"/>
+      <!-- Down Tube -->
+      <path d="M465,402 Q524,352 574,290" stroke-width="9.5"/>
+      <!-- Gently Curved Top Tube -->
+      <path d="M422,268 Q492,272 564,258" stroke-width="8.5"/>
+      <!-- Head Tube -->
+      <line x1="561" y1="250" x2="575" y2="294" stroke-width="11"/>
+      <!-- Front Fork -->
+      <path d="M575,294 Q594,344 615,396" stroke-width="7.5"/>
+    </g>
+
+    <!-- Front Chainring -->
+    <g transform="translate(465,402)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="2s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="23" fill="#DCE2E8" stroke="#687382" stroke-width="3"/>
+        <circle cx="0" cy="0" r="15" fill="none" stroke="#8F9AA8" stroke-width="2" stroke-dasharray="6 4"/>
+        <circle cx="0" cy="0" r="7" fill="#5D6773"/>
+      </g>
+    </g>
+
+    <!-- Seat Post & Vintage Leather Saddle -->
+    <line x1="422" y1="268" x2="414" y2="244" stroke="#CBD3DC" stroke-width="6" stroke-linecap="round"/>
+    <path d="M384,242 C386,232 406,231 424,236 C434,239 440,244 434,248 C422,251 392,250 384,242 Z" fill="#9E5626" stroke="#6E3916" stroke-width="2"/>
+    <path d="M393,249 Q395,256 401,252 M403,249 Q405,256 411,252" fill="none" stroke="#B8C2CC" stroke-width="2"/>
+
+    <!-- Stem, Cruiser Handlebars & Brass Bell -->
+    <line x1="561" y1="250" x2="554" y2="220" stroke="#CBD3DC" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Far Handlebar Grip -->
+    <path d="M554,220 C548,214 536,216 526,220" fill="none" stroke="#B8C2CC" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="533" y1="217" x2="520" y2="221" stroke="#7A421C" stroke-width="7.5" stroke-linecap="round"/>
+    <!-- Near Handlebar Curve & Grip -->
+    <path d="M554,220 C544,222 530,224 514,226" fill="none" stroke="#DCE2E8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="523" y1="225" x2="508" y2="227" stroke="#9E5626" stroke-width="8.5" stroke-linecap="round"/>
+    <!-- Brass Bell -->
+    <path d="M541,218 A7,7 0 0,1 555,218 Z" fill="#F2C14E" stroke="#B8841E" stroke-width="1.4"/>
+
+    <!-- Front Wicker Basket with a Little Fish Peeking Out -->
+    <g transform="translate(576,228)">
+      <line x1="-10" y1="12" x2="6" y2="12" stroke="#9AA5B1" stroke-width="3"/>
+      <line x1="-3" y1="46" x2="10" y2="42" stroke="#9AA5B1" stroke-width="2.5"/>
+      <!-- Little silver-blue fish peeking out of basket -->
+      <g transform="translate(30,2) rotate(-18)">
+        <path d="M-12,6 C-6,-6 12,-8 22,2 C14,10 -2,12 -12,6 Z" fill="#63A8CC" stroke="#366B8A" stroke-width="1.4"/>
+        <polygon points="-11,6 -22,-1 -20,12" fill="#4C93B8" stroke="#366B8A" stroke-width="1.2"/>
+        <circle cx="13" cy="2" r="2" fill="#1D2D3A"/>
+      </g>
+      <!-- Basket body -->
+      <polygon points="4,8 56,8 48,50 10,50" fill="url(#basketGrad)" stroke="#7F4F20" stroke-width="2" stroke-linejoin="round"/>
+      <line x1="7" y1="22" x2="53" y2="22" stroke="#8C5926" stroke-width="1.6"/>
+      <line x1="9" y1="36" x2="50" y2="36" stroke="#8C5926" stroke-width="1.6"/>
+      <line x1="20" y1="8" x2="22" y2="50" stroke="#8C5926" stroke-width="1.6"/>
+      <line x1="36" y1="8" x2="35" y2="50" stroke="#8C5926" stroke-width="1.6"/>
+      <rect x="1" y="5" width="58" height="6" rx="3" fill="#E3AD6A" stroke="#7F4F20" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- PELICAN (Upper body gently rocks with pedaling rhythm, anchored at hip) -->
+  <g id="pelican">
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 414 278; 1.6 414 278; 0 414 278; -1.2 414 278; 0 414 278"
+      dur="2s" repeatCount="indefinite"/>
+
+    <!-- Far Wing reaching to far handlebar grip -->
+    <path d="M446,208 C472,202 500,210 524,220 C512,230 486,232 456,226 Z" fill="#DAD5CA" stroke="#B5AFA2" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <!-- Tail Feathers -->
+    <g>
+      <path d="M352,248 L314,234 L334,254 L318,262 L352,266 Z" fill="#526072" stroke="#3D4857" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M358,242 L328,236 L346,254 Z" fill="#F2EFE8"/>
+    </g>
+
+    <!-- Plump Pelican Body -->
+    <path d="M348,252 C344,216 376,186 426,186 C462,186 488,208 486,238 C484,268 452,286 412,286 C378,286 352,272 348,252 Z"
+          fill="url(#pelicanBody)" stroke="#C7C1B5" stroke-width="2"/>
+
+    <!-- Graceful S-Curved Neck & Head -->
+    <path d="M446,204 C446,174 456,142 470,122 C480,108 504,104 516,116 C524,124 522,140 510,148 C496,158 486,184 484,218 Z"
+          fill="url(#pelicanBody)" stroke="#C7C1B5" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Breezy Head Crest Feathers -->
+    <g>
+      <path fill="#FFFFFF" stroke="#C7C1B5" stroke-width="1.6" stroke-linejoin="round">
+        <animate attributeName="d" dur="1s" repeatCount="indefinite"
+          values="M475,116 C462,104 450,106 444,114 C456,114 462,118 468,124 C458,122 452,126 448,132 C458,130 466,130 474,132 Z;
+                  M475,116 C460,100 448,101 441,109 C454,111 461,116 468,124 C457,120 450,123 445,128 C456,128 466,129 474,132 Z;
+                  M475,116 C462,104 450,106 444,114 C456,114 462,118 468,124 C458,122 452,126 448,132 C458,130 466,130 474,132 Z"/>
+      </path>
+    </g>
+
+    <!-- Fluttering Nautical Scarf -->
+    <g>
+      <!-- Streaming scarf tails -->
+      <path fill="#E35644" stroke="#B83B2C" stroke-width="1.4" stroke-linejoin="round">
+        <animate attributeName="d" dur="1s" repeatCount="indefinite"
+          values="M454,178 C430,174 404,186 380,178 C394,192 422,196 454,190 Z;
+                  M454,178 C428,184 404,172 378,184 C396,196 424,188 454,190 Z;
+                  M454,178 C430,174 404,186 380,178 C394,192 422,196 454,190 Z"/>
+      </path>
+      <path fill="#2C4E6E" stroke="#1E3852" stroke-width="1.3" stroke-linejoin="round">
+        <animate attributeName="d" dur="1s" repeatCount="indefinite"
+          values="M454,186 C432,192 412,204 392,198 C406,210 428,208 456,196 Z;
+                  M454,186 C432,198 410,194 390,206 C408,214 430,204 456,196 Z;
+                  M454,186 C432,192 412,204 392,198 C406,210 428,208 456,196 Z"/>
+      </path>
+      <!-- Scarf collar wrap -->
+      <path d="M448,176 Q470,185 492,179 L490,194 Q468,200 446,190 Z" fill="#E35644" stroke="#B83B2C" stroke-width="1.5"/>
+      <path d="M456,180 L454,192 M470,183 L468,196 M483,182 L481,195" stroke="#FFF6E5" stroke-width="2.4"/>
+    </g>
+
+    <!-- Iconic Pelican Beak & Gular Pouch -->
+    <g id="pelicanBeak">
+      <!-- Gular Pouch (gentle happy bounce) -->
+      <path fill="url(#pouchGrad)" stroke="#C9791D" stroke-width="1.8" stroke-linejoin="round">
+        <animate attributeName="d" dur="2s" repeatCount="indefinite"
+          values="M512,134 C516,162 544,180 580,174 C612,169 634,154 646,138 L516,130 Z;
+                  M512,134 C517,166 546,184 582,177 C613,171 634,154 646,138 L516,130 Z;
+                  M512,134 C516,162 544,180 580,174 C612,169 634,154 646,138 L516,130 Z"/>
+      </path>
+      <!-- Subtle pouch highlight -->
+      <path d="M532,154 C554,168 584,168 614,154" fill="none" stroke="#FFE49E" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+      <!-- Upper Bill with Classic Hooked Tip -->
+      <path d="M514,116 C554,118 606,124 646,133 C654,135 654,142 646,144 C644,140 640,138 632,138 L512,134 Z"
+            fill="url(#beakUpper)" stroke="#C86D24" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Happy Smile Line -->
+      <path d="M514,133 Q568,137 642,138" fill="none" stroke="#A65214" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Nostril -->
+      <ellipse cx="534" cy="124" rx="3.2" ry="1.5" fill="#B85C1A" transform="rotate(6 534 124)"/>
+    </g>
+
+    <!-- Expressive Eye with Natural Blink (4s = 2x in 8s) -->
+    <g transform="translate(502,121)">
+      <circle cx="0" cy="0" r="8.2" fill="#FBE5B0"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale"
+          values="1 1; 1 1; 1 0.1; 1 1; 1 1"
+          keyTimes="0; 0.88; 0.92; 0.96; 1"
+          dur="4s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="6" fill="#FFFFFF"/>
+        <circle cx="1.6" cy="0" r="3.6" fill="#1F2933"/>
+        <circle cx="2.8" cy="-1.5" r="1.4" fill="#FFFFFF"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- NEAR SIDE: Pelican Right Leg, Near Crank & Pedal (in front of chainring) -->
+  <g id="nearSidePedaling">
+    <!-- Near Leg (starts at 0 deg phase, exact 2-link IK) -->
+    <path fill="none" stroke="#F09A2E" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="d" dur="2s" repeatCount="indefinite"
+        values="M414,278 L491,306 L493,394;
+                M414,278 L477,330 L483,418;
+                M414,278 L467,340 L459,428;
+                M414,278 L471,337 L435,418;
+                M414,278 L481,326 L425,394;
+                M414,278 L492,303 L435,370;
+                M414,278 L496,280 L459,360;
+                M414,278 L496,283 L483,370;
+                M414,278 L491,306 L493,394"/>
+    </path>
+    <!-- Leg highlight line for dimension -->
+    <path fill="none" stroke="#FBC066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+      <animate attributeName="d" dur="2s" repeatCount="indefinite"
+        values="M414,278 L491,306 L493,394;
+                M414,278 L477,330 L483,418;
+                M414,278 L467,340 L459,428;
+                M414,278 L471,337 L435,418;
+                M414,278 L481,326 L425,394;
+                M414,278 L492,303 L435,370;
+                M414,278 L496,280 L459,360;
+                M414,278 L496,283 L483,370;
+                M414,278 L491,306 L493,394"/>
+    </path>
+
+    <!-- Near Crank Arm + Level Pedal + Near Webbed Foot -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 465 402" to="360 465 402" dur="2s" repeatCount="indefinite"/>
+      <line x1="465" y1="402" x2="499" y2="402" stroke="#CBD3DC" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="465" cy="402" r="5" fill="#4C5663"/>
+      <g transform="translate(499,402)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="2s" repeatCount="indefinite"/>
+          <rect x="-13" y="-3" width="26" height="7" rx="2.5" fill="#2B3038"/>
+          <rect x="-8" y="-1" width="16" height="2" rx="1" fill="#F2C14E"/>
+          <g transform="translate(-4,-6)">
+            <use href="#webbedFoot"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- PELICAN NEAR WING (Foreground, reaching forward to grip the handlebar) -->
+  <g id="pelicanNearWing">
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 414 278; 1.6 414 278; 0 414 278; -1.2 414 278; 0 414 278"
+      dur="2s" repeatCount="indefinite"/>
+    <!-- Feathered Wing Shape -->
+    <path d="M406,208 C432,198 468,208 515,222 C522,224 522,232 512,234 C478,242 440,256 392,258 C374,258 366,246 374,232 C382,218 392,212 406,208 Z"
+          fill="url(#pelicanWing)" stroke="#BDB7AA" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Dark Slate Primary Wingtip Accents -->
+    <path d="M372,244 C394,244 416,241 440,234 C422,252 396,258 378,256 C370,254 368,249 372,244 Z" fill="#526072"/>
+    <!-- Subtle Feather Layer Lines -->
+    <path d="M396,226 Q424,224 458,221 M390,237 Q422,235 462,229" fill="none" stroke="#CFC9BC" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Wingtip "Fingers" Wrapped Cheerfully Around Grip -->
+    <path d="M506,221 C516,220 522,224 520,230 C516,234 508,233 503,230" fill="#FFFFFF" stroke="#BDB7AA" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

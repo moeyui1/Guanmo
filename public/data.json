@@ -7,6 +7,22 @@
       "prompt": "Create an original animated SVG of a pelican riding a bicycle.\n\nUse a 960 by 540 canvas (viewBox=\"0 0 960 540\"). Show the complete pelican and bicycle clearly. Make the scene visually appealing and the cycling motion convincing, with rotating wheels and pedaling feet. The animation should loop seamlessly every 8 seconds and start automatically.\n\nMake the SVG fully self-contained. Use only SVG shapes, inline CSS, and/or native SVG animation (SMIL). Do not use JavaScript, external assets, external fonts, links to external resources, or embedded raster images. Do not include a model name, watermark, or explanatory text in the artwork.\n\nReturn only the complete SVG source, starting with <svg and ending with </svg>, without Markdown fences or commentary.",
       "samples": [
         {
+          "id": "pelican-copilot-2026-12-04T14-07-30-984Z-gemini-4-neon-pelican",
+          "model": "Gemini 4 Neon",
+          "provider": "Google",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/pelican/copilot/copilot-2026-12-04T14-07-30-984Z-gemini-4-neon-pelican.svg"
+        },
+        {
+          "id": "pelican-copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-pelican",
+          "model": "GPT-6.2 Astra",
+          "provider": "OpenAI",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/pelican/copilot/copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-pelican.svg"
+        },
+        {
           "id": "pelican-gpt-6-astra",
           "model": "GPT-6 Astra",
           "provider": "OpenAI",
@@ -509,6 +525,22 @@
       "prompt": "Create an original animated SVG of a pelican riding a bicycle from right to left across the scene.\n\nUse a 960 by 540 canvas (viewBox=\"0 0 960 540\"). Show the complete pelican and bicycle clearly. The pelican and bicycle must face left and visibly travel from the right side of the canvas to the left side, changing position relative to the scene rather than cycling in place. Make the scene visually appealing and the cycling motion convincing, with rotating wheels and pedaling feet. The animation should loop seamlessly every 8 seconds and start automatically.\n\nMake the SVG fully self-contained. Use only SVG shapes, inline CSS, and/or native SVG animation (SMIL). Do not use JavaScript, external assets, external fonts, links to external resources, or embedded raster images. Do not include a model name, watermark, or explanatory text in the artwork.\n\nReturn only the complete SVG source, starting with <svg and ending with </svg>, without Markdown fences or commentary.",
       "samples": [
         {
+          "id": "pelican-left-copilot-2026-12-04T14-07-30-986Z-gemini-4-neon-pelican-left",
+          "model": "Gemini 4 Neon",
+          "provider": "Google",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/pelican-left/copilot/copilot-2026-12-04T14-07-30-986Z-gemini-4-neon-pelican-left.svg"
+        },
+        {
+          "id": "pelican-left-copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-pelican-left",
+          "model": "GPT-6.2 Astra",
+          "provider": "OpenAI",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/pelican-left/copilot/copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-pelican-left.svg"
+        },
+        {
           "id": "pelican-left-copilot-2026-09-09T02-36-06-502Z-gpt-6-astra",
           "model": "GPT-6 Astra",
           "provider": "OpenAI",
@@ -681,6 +713,18 @@
           "reasoning": "default",
           "home": true,
           "src": "assets/calico-skateboard-left/copilot/copilot-2026-12-04T13-56-43-797Z-gemini-4-neon.svg",
+          "prompt": "生成一张三花猫滑着滑板从右到左前进的svg动图",
+          "presentation": {
+            "fit": "contain"
+          }
+        },
+        {
+          "id": "calico-skateboard-left-copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-calico-skateboard-left",
+          "model": "GPT-6.2 Astra",
+          "provider": "OpenAI",
+          "reasoning": "default",
+          "home": true,
+          "src": "assets/calico-skateboard-left/copilot/copilot-2026-12-04T14-07-30-986Z-gpt-6.2-astra-calico-skateboard-left.svg",
           "prompt": "生成一张三花猫滑着滑板从右到左前进的svg动图",
           "presentation": {
             "fit": "contain"
@@ -954,6 +998,7 @@
   ],
   "modelOrder": [
     "Gemini 4 Neon",
+    "GPT-6.2 Astra",
     "MiMo-V2.6-Flash",
     "DeepSeek-V4.1-Flash",
     "GPT-6 Astra",
@@ -990,6 +1035,12 @@
       "provider": "Google",
       "releaseDate": "2026-11-18",
       "source": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "releaseDate": "2026-11-17",
+      "source": "https://developers.openai.com/api/docs/changelog"
     },
     {
       "model": "MiMo-V2.6-Flash",

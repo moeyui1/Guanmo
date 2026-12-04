@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">The pelican's morning commute</title>
+  <desc id="desc">A white pelican pedals a coral-red bicycle leftward along a sunny seaside promenade, its blue scarf fluttering behind it.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#98d9dd"/><stop offset="1" stop-color="#fff0cb"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#81c6bf"/><stop offset="1" stop-color="#499d9c"/>
+    </linearGradient>
+    <linearGradient id="pouch" x2="0.2" y2="1">
+      <stop stop-color="#ffce71"/><stop offset="1" stop-color="#ed8b52"/>
+    </linearGradient>
+    <pattern id="ripples" width="113" height="22" patternUnits="userSpaceOnUse">
+      <path d="M7 6h21m5 0h5m29 11h30" fill="none" stroke="#dcf0d7" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+    </pattern>
+    <pattern id="stones" width="174" height="51" patternUnits="userSpaceOnUse">
+      <path d="M0 50h174M54 50l12-16m69-22h20" fill="none" stroke="#d3b392" stroke-width="2"/>
+      <path d="M21 21h5m67 18h3" stroke="#c7a687" stroke-width="2" stroke-linecap="round"/>
+    </pattern>
+    <g id="wheel">
+      <circle r="38" fill="none" stroke="#203e4a" stroke-width="8"/>
+      <circle r="35.5" fill="none" stroke="#f6dfb1" stroke-width="3"/>
+      <g fill="none" stroke="#526e70" stroke-width="1.7">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="-2160" dur="8s" repeatCount="indefinite"/>
+        <path d="M-34 0h68M0-34v68M-24-24l48 48m-48 0 48-48M-31.4-13l62.8 26m-44.4-44.4 26 62.8m-44.4-18.4 62.8-26m-44.4 44.4 26-62.8"/>
+        <path d="M12-28l2-5" stroke="#fff4cc" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <circle r="5.5" fill="#dcc49b" stroke="#203e4a" stroke-width="2"/>
+    </g>
+    <g id="rider" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="-5" cy="45" rx="112" ry="6" fill="#9d816b" opacity=".23"/>
+      <use href="#wheel" x="-83"/><use href="#wheel" x="68"/>
+      <!-- The far leg runs half a turn ahead of the near one. -->
+      <path fill="none" stroke="#b87444" stroke-width="7">
+        <animate attributeName="d" dur="1s" repeatCount="indefinite" values="
+          M18-82 Q2-66 -20-56 L-22-21;
+          M18-82 Q4-62 -14-49 L-17-9;
+          M18-82 Q9-60 -5-46 L-5-4;
+          M18-82 Q16-60 2-48 L7-9;
+          M18-82 Q19-63 7-53 L12-21;
+          M18-82 Q13-70 2-60 L7-33;
+          M18-82 Q5-74 -9-65 L-5-38;
+          M18-82 Q0-73 -18-63 L-17-33;
+          M18-82 Q2-66 -20-56 L-22-21"/>
+      </path>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" values="-22 -21;-17 -9;-5 -4;7 -9;12 -21;7 -33;-5 -38;-17 -33;-22 -21"/>
+        <path d="M-10 3H8" stroke="#284652" stroke-width="4"/>
+        <path d="M2-3Q6-1 5 1H-12l5-4 3 1 4-3Z" fill="#cb8549"/>
+      </g>
+      <path d="M-83 0l17-67-11-22h-10m81 68 25-64" fill="none" stroke="#294953" stroke-width="6"/>
+      <path d="M-66-63l61 42 73 21-51-64-22 43-59-52 81 9" fill="none" stroke="#aa493b" stroke-width="8"/>
+      <path d="M-66-64l61 42m73 21L17-65l-22 43m-59-52 81 9" fill="none" stroke="#f57759" stroke-width="4.5"/>
+      <path d="M-83 0l16-62" stroke="#f47b5c" stroke-width="5"/>
+      <path d="M-74-90q-9-5-17 0" fill="none" stroke="#754c3a" stroke-width="7"/>
+      <path d="M7-84q-3-4 2-5l25 1q5 1 2 5-9 4-29-1Z" fill="#654b42"/>
+      <path d="M-5-31L69-5a5 5 0 0 1-2 10L-7-11a10 10 0 0 1 2-20Z" fill="#f3a47b" stroke="#9e5344" stroke-width="2.5"/>
+      <circle cx="-5" cy="-21" r="9" fill="#f8d3a0" stroke="#aa6251" stroke-width="2"/>
+      <g transform="translate(-5 -21)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="1s" repeatCount="indefinite"/>
+          <path d="M-17 0h34" stroke="#34535a" stroke-width="4"/>
+          <circle r="3.5" fill="#fbe8c7"/>
+        </g>
+      </g>
+      <path fill="none" stroke="#e9a250" stroke-width="8">
+        <animate attributeName="d" dur="1s" repeatCount="indefinite" values="
+          M13-86 Q6-68 -1-55 L12-21;
+          M13-86 Q4-74 -6-62 L7-33;
+          M13-86 Q-1-77 -16-66 L-5-38;
+          M13-86 Q-5-74 -25-64 L-17-33;
+          M13-86 Q-5-69 -27-57 L-22-21;
+          M13-86 Q-3-66 -22-51 L-17-9;
+          M13-86 Q1-63 -15-48 L-5-4;
+          M13-86 Q5-64 -7-49 L7-9;
+          M13-86 Q6-68 -1-55 L12-21"/>
+      </path>
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" values="12 -21;7 -33;-5 -38;-17 -33;-22 -21;-17 -9;-5 -4;-17 -9;12 -21" keyTimes="0;.125;.25;.375;.5;.625;.75;.875;1"/>
+        <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" values="12 -21;7 -33;-5 -38;-17 -33;-22 -21;-17 -9;-5 -4;7 -9;12 -21"/>
+        <path d="M-12 4H8" stroke="#253f49" stroke-width="5"/>
+        <path d="M2-5q4 1 4 6-7 3-23 0l6-5 4 2 4-4Z" fill="#ffb951" stroke="#b97b41" stroke-width="1.5"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 0" dur=".5s" repeatCount="indefinite"/>
+        <!-- Swept tail, white breast, and folded flight feathers. -->
+        <path d="M33-126q27 3 49-10l-10 13 15-3q-11 17-44 24Z" fill="#385460" stroke="#294654" stroke-width="2.5"/>
+        <path d="M-60-178q22-4 28 16c5 18-3 28 15 31 27-9 46-5 68 6l18 1q-11 30-42 38c-25 7-51 1-65-17-12-16-9-34-18-43q-13-11-4-32Z" fill="#fff8e4" stroke="#395763" stroke-width="2.8"/>
+        <path d="M-33-127q9 22 40 27 25 3 52-17-11 24-37 30-44 9-57-17Z" fill="#d9e3d8"/>
+        <path d="M-1-131q37-9 70 8-7 5-14 6l4 2q-12 5-22 4l4 3q-27 4-49-9Z" fill="#789198"/>
+        <path d="M14-127q22-1 42 5m-48 0q18 5 36 6" fill="none" stroke="#526f78" stroke-width="2"/>
+        <path d="M-19-132q-12 1-23 14-13 15-39 21-8 2-7 7 8 4 19 0l-4 4c18-1 42-11 57-25q11-12-3-21Z" fill="#f6efdb" stroke="#395763" stroke-width="2.6"/>
+        <path d="M-67-94q17-5 28-14" fill="none" stroke="#bccbc6" stroke-width="2"/>
+        <path d="M-50-156q18 1 26 8 12 9 31 0l-7 9 8 3q-23 8-36-6l-19-5Z" fill="#278c98" stroke="#326675" stroke-width="2">
+          <animate attributeName="d" dur="1s" repeatCount="indefinite" values="M-50-156q18 1 26 8 12 9 31 0l-7 9 8 3q-23 8-36-6l-19-5Z;M-50-156q18 1 26 5 12 4 31-4l-7 9 8 3q-23 8-36-2l-19-5Z;M-50-156q18 1 26 8 12 9 31 0l-7 9 8 3q-23 8-36-6l-19-5Z"/>
+        </path>
+        <path d="M-59-155q12 4 24-4l4 9q-13 9-26 5Z" fill="#399da6" stroke="#326675" stroke-width="2"/>
+        <path d="M-86-182q1-18 17-21 11-2 21 3l8-2-5 6 8 1-7 4q6 11-2 22-10 12-27 6l-12-5Z" fill="#fff9e6" stroke="#395763" stroke-width="2.8"/>
+        <path d="M-174-161q48-14 91-22l13 11q-5 18-22 23-22 7-61-4Z" fill="url(#pouch)" stroke="#985e3d" stroke-width="2.6"/>
+        <path d="M-176-161q32-15 93-26 6 0 8 6l-2 5q-52 3-96 17Z" fill="#ffcf77" stroke="#97603d" stroke-width="2.3"/>
+        <path d="M-137-156q26 9 43 2" fill="none" stroke="#d89050" stroke-width="2"/>
+        <ellipse cx="-76" cy="-188" rx="7.5" ry="8" fill="#eac47a"/>
+        <circle cx="-77.5" cy="-189" r="4.4" fill="#243f49"/><circle cx="-79" cy="-190.5" r="1.4" fill="#fff"/>
+        <path d="M-78-198q5-3 10 0" fill="none" stroke="#61777a" stroke-width="2"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="735" cy="100" r="59" fill="#fff4c9" opacity=".35"/>
+  <circle cx="735" cy="100" r="46" fill="#fff1bc"/>
+  <g fill="#fff8e5" opacity=".84">
+    <path d="M43 96q8-11 23-8 6-22 30-20 18 2 22 16 22-4 31 12Z"/>
+    <path d="M356 65q10-11 25-9 9-21 30-17 15 2 20 17 20-3 30 9Z"/>
+    <path d="M822 138q10-11 23-8 6-19 25-18 15 0 23 16 20-3 29 10Z"/>
+  </g>
+  <g fill="none" stroke="#60868a" stroke-width="2.7" stroke-linecap="round">
+    <path d="M209 120q10-2 17 7 2-10 13-13m26 24q7-2 12 4 3-7 10-9m256-38q8-1 14 6 3-9 12-11"/>
+  </g>
+  <path d="M0 232q65-32 119-15t109 10q74-7 126 11 69 20 135-3 80-31 160-9 65 19 128-7 87-42 183-34v89H0Z" fill="#a1c9bd"/>
+  <path d="M650 250q79-15 112-36l60-8 49-19 89 6v71Z" fill="#729e98"/>
+  <g transform="translate(840 198)">
+    <path d="M-10 4l4-45H6L11 3Z" fill="#fff1d2"/>
+    <path d="M-8-16l1-12H7l1 12Z" fill="#d96c54"/>
+    <path d="M-8-41H8v-4H-8Zm2-5v-10H6v10Z" fill="#375866"/>
+    <path d="M-3-54h6v7h-6Z" fill="#ffe5a0"/>
+    <path d="M-9-56l9-8 9 8Z" fill="#c15f4b"/>
+  </g>
+  <path d="M0 242q173 5 360 0t330 0 270-1v113H0Z" fill="url(#water)"/>
+  <rect y="248" width="960" height="104" fill="url(#ripples)"/>
+  <g transform="translate(168 274)">
+    <path d="M-21 0h42l-7 6h-27Z" fill="#426974"/>
+    <path d="M1-36V-3h-21Z" fill="#fff3d4"/><path d="M4-27L18-3H4Z" fill="#e9a171"/>
+  </g>
+  <path d="M0 348h960v192H0Z" fill="#efd5b3"/>
+  <rect y="354" width="960" height="186" fill="url(#stones)"/>
+  <path d="M0 344h960v7H0Z" fill="#f8e9c9"/>
+  <g stroke="#456b6e" fill="none">
+    <path d="M0 316h960" stroke-width="5"/><path d="M0 331h960" stroke-width="2"/>
+    <path d="M32 312v37m128-37v37m128-37v37m128-37v37m128-37v37m128-37v37m128-37v37m128-37v37" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M0 467h960v5H0Z" fill="#fff0cf"/>
+  <path d="M0 475h960v2H0Z" fill="#d5aa89"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="744 421" to="-696 421" dur="8s" repeatCount="indefinite"/>
+    <use href="#rider"/><use href="#rider" x="1440"/>
+  </g>
+</svg>

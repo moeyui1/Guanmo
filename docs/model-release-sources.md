@@ -5,6 +5,7 @@
 | 模型 | 发布日期 | 官方来源 |
 |---|---|---|
 | Gemini 4 Neon | 2026-11-18 | [官方记录](https://ai.google.dev/gemini-api/docs/changelog) |
+| GPT-6.2 Astra | 2026-11-17 | [官方记录](https://developers.openai.com/api/docs/changelog) |
 | MiMo-V2.6-Flash | 2026-09-22 | [官方记录](https://mimo.xiaomi.com/mimo-v2-6/article.html) |
 | DeepSeek-V4.1-Flash | 2026-09-10 | [官方记录](https://api-docs.deepseek.com/updates) |
 | GPT-6 Astra | 2026-09-03 | [官方记录](https://developers.openai.com/api/docs/changelog) |
@@ -56,3 +57,4 @@
 
 - MiMo-V2.6-Flash：采用小米官方 MiMo-V2.6 系列发布文章的 2026-09-22；提供方记为 Xiaomi，型号名称遵循文章中的 MiMo-V2.6-Flash。
 - Gemini 4 Neon：采用 Gemini API 官方更新日志的 2026-11-18 GA 发布日期。
+- GPT-6.2 Astra：采用 OpenAI API 官方更新日志的 2026-11-17 发布日期。

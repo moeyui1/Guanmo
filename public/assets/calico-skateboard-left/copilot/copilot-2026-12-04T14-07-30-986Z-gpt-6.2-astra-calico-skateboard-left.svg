@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300"
+     viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
+  <title id="title">三花猫的滑板时光</title>
+  <desc id="desc">一只橘、黑、白相间的三花猫踩着薄荷绿滑板，从画面右侧滑向左侧，尾巴随风轻摆。</desc>
+
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffe4cb"/>
+      <stop offset="1" stop-color="#fff5df"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="10" fill="#34313b"/>
+      <circle r="6" fill="#feac78"/>
+      <path d="M0-5v3 M4.3 2.5l-2.6-1.5 M-4.3 2.5l2.6-1.5"
+            fill="none" stroke="#985b50" stroke-width="2" stroke-linecap="round"/>
+      <circle r="1.8" fill="#fff5df"/>
+      <animateTransform attributeName="transform" type="rotate"
+                        from="0" to="-360" dur=".4s" repeatCount="indefinite"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="300" fill="url(#sky)"/>
+  <circle cx="650" cy="63" r="32" fill="#ffc586"/>
+  <path d="M0 180Q90 104 197 167T400 159T615 151T800 143V224H0Z" fill="#e1e9ce"/>
+  <path d="M0 193Q113 156 239 187T489 179T800 184V227H0Z" fill="#b9d5bd"/>
+  <path d="M0 214H800V300H0Z" fill="#e8cbb1"/>
+  <path d="M0 218H800" stroke="#fff1d8" stroke-width="4"/>
+  <path d="M28 257h46m123-20h23m96 40h62m145-25h35m143 14h49"
+        fill="none" stroke="#d7b79e" stroke-width="3" stroke-linecap="round"/>
+
+  <g transform="translate(458 0)">
+    <animateTransform attributeName="transform" type="translate"
+                      values="458 0;-250 0;-250 0;830 0;458 0"
+                      keyTimes="0;.65555;.67;.67001;1"
+                      calcMode="linear" dur="7s" repeatCount="indefinite"/>
+    <ellipse cx="112" cy="234" rx="85" ry="5" fill="#a78070" opacity=".23"/>
+
+    <!-- 滑板与逆时针滚动的轮子 -->
+    <path d="M62 213v10m90-10v10" stroke="#69616a" stroke-width="6"/>
+    <g transform="translate(62 224)"><use href="#wheel"/></g>
+    <g transform="translate(152 224)"><use href="#wheel"/></g>
+    <path d="M27 202q7 6 19 6h121q12 0 22-8l3 5q-9 12-24 12H46q-14 0-22-10Z"
+          fill="#67bcab" stroke="#393440" stroke-width="3" stroke-linejoin="round"/>
+
+    <g stroke="#393440" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate"
+                        values="-1 95 205;1 95 205;-1 95 205" dur=".8s" repeatCount="indefinite"/>
+
+      <!-- 翘起的花尾巴 -->
+      <g fill="none">
+        <animateTransform attributeName="transform" type="rotate"
+                          values="-5 147 165;6 147 165;-5 147 165" dur="1.6s" repeatCount="indefinite"/>
+        <path d="M147 165q37 1 36-32t24-34" stroke-width="21"/>
+        <path d="M147 165q37 1 36-32t24-34" stroke="#ed9551" stroke-width="15"/>
+        <path d="M183 130q0-12 5-19" stroke="#fff9ed" stroke-width="15"/>
+        <path d="M195 103q5-4 12-4" stroke-width="15"/>
+      </g>
+
+      <!-- 后侧两只爪子与身体 -->
+      <path d="M85 169l15 29q3 7-5 7h-8l-19-28m54-5 21 29q3 5 10 5h6q6-1 2-8l-15-34"
+            fill="#cbbfb4"/>
+      <path d="M62 151q16-20 47-17 42 1 49 24 6 17-11 28l-9 18q-2 4-9 4h-7q-6-1-3-7l5-16q-16 5-33-2l-7 21q-1 4-8 4h-6q-6 0-4-7l5-24q-15-9-9-26Z"
+            fill="#fff9ed"/>
+      <path d="M91 137q20-5 37 2 4 15-8 21-9 4-14-4-3-7-15-5-8-3 0-14Z"
+            fill="#ed9551" stroke="none"/>
+      <path d="M138 143q15 5 18 18 1 10-9 12-14 1-15-12-1-9 6-18Z"
+            fill="#393440" stroke="none"/>
+
+      <!-- 朝左的猫脸 -->
+      <path d="M34 128l-2-29q0-4 4-2l20 15q10-2 18 2l18-14q4-3 4 2l-3 30q6 19-9 32-12 10-32 6-26-4-27-23 0-11 9-19Z"
+            fill="#fff9ed"/>
+      <path d="M35 102l19 13q7 11-2 19-7 5-13 2l-10 5q1-7 8-13Z"
+            fill="#ed9551" stroke="none"/>
+      <path d="M74 116l19-14-3 29q3 10-6 14-9 3-14-7-5-11 4-22Z"
+            fill="#393440" stroke="none"/>
+      <path d="M38 107l10 8-9 4Zm49 4-8 7 9 3Z" fill="#eda69c" stroke="none"/>
+      <path d="M37 143q4-6 8-1m20 1q4-6 9-1" fill="none"/>
+      <path d="M48 148q4-2 8 0l-4 5Z" fill="#d88280" stroke="none"/>
+      <path d="M52 153q-3 6-7 2m7-2q2 5 6 3M35 150l-16-3m16 8-15 3m51-7 14-3m-14 8 13 3"
+            fill="none" stroke-width="1.8"/>
+    </g>
+
+    <!-- 向后掠过的风线 -->
+    <g fill="none" stroke="#c99678" stroke-width="3" stroke-linecap="round">
+      <path d="M198 170h25m-13 9h22m-42 10h16"/>
+      <animate attributeName="opacity" values=".25;.8;.25" dur=".8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
